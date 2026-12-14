@@ -21,8 +21,9 @@
 
   <link rel="preconnect" href="https://fonts.googleapis.com" />
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
-  <link href="https://fonts.googleapis.com/css2?family=Lexend:wght@300;400;500;600;700&display=swap" rel="stylesheet" />
+  <link href="https://fonts.googleapis.com/css2?family=JetBrains+Mono:wght@500;700&family=Lexend:wght@300;400;500;600;700&display=swap" rel="stylesheet" />
   <link rel="stylesheet" href="styles.css" />
+  <script>try{var t=localStorage.getItem('theme');if(t==='dark'||t==='light')document.documentElement.setAttribute('data-theme',t)}catch(e){}</script>
 </head>
 
 <body>
@@ -65,130 +66,84 @@
     </header>
     <div class="main">
       <div class="home">
-        <div class="hero">
-          <img src="stephen-awuah.jpg" alt="Stephen Awuah" />
+        <div class="intro">
+          <div class="intro__text">
+            <p class="intro__lead">Stephen Awuah</p>
+            <p class="intro__role">Protocol Engineer at
+              <a class="intro__org" href="https://www.chainpayai.app/" target="_blank" rel="noreferrer"><img
+                src="logos/chainpay.png" alt="" width="16" height="16" />ChainPay</a></p>
+          </div>
+          <img class="intro__photo" src="stephen-awuah.jpg" alt="Stephen Awuah" width="150" height="150" />
         </div>
 
         <div class="bio">
           <div class="bio__description">
-            <p>Hi&nbsp;I&rsquo;m Stephen Awuah, a &#127468;&#127469;&nbsp;software &amp; protocol engineer based in Accra.</p>
+            <p>I&rsquo;m Stephen Awuah, a software engineer from Ghana 🇬🇭. I build infrastructure that moves money and controls who can move it. Over four years I've designed and shipped products end to end in analytics, proptech, enterprise software and payments.<br />
+              Some things I'm passionate about include distributed systems, zero-knowledge
+              proofs and on-chain tokenisation.</p>
 
-            <p>For the past four years I&rsquo;ve built products across analytics, proptech, enterprise software, and now payment
-              infrastructure. I work where product decisions meet hard systems constraints: money movement, permissions,
-              observability, and distributed services.</p>
-
-            <p>I worked at <a href="https://www.mpcircle.org/" target="_blank" rel="noreferrer">Mensa Philosophical Circle</a>,
-              a technology company doing custom development, talent development, outsourcing and IT infrastructure, and then
-              moved to <a href="https://enyata.com/" target="_blank" rel="noreferrer">Enyata</a>, a custom enterprise software
-              firm working across AI, blockchain and cloud &mdash; digital lending, savings and investment, and healthcare
-              platforms among its work.</p>
-
-            <p>My current chapter is protocol engineering &mdash; payment primitives, trust boundaries, and agent-facing tooling that
-              let software move money safely. Solana is the first settlement layer for
-              <a href="https://www.chainpayai.app/" target="_blank" rel="noreferrer">ChainPay</a>. I also build
-              in public with <a href="https://solana-ghana-community.onrender.com/" target="_blank" rel="noreferrer">Solana Ghana</a>,
-              a Ghana-first on-ramp for builders.</p>
-
-            <p>Find me here &mdash; <a href="https://twitter.com/stawuah__" target="_blank" rel="noreferrer">twitter</a> /
-              <a href="https://linkedin.com/in/stawuah" target="_blank" rel="noreferrer">linkedin</a> /
-              <a href="https://github.com/stawuah" target="_blank" rel="noreferrer">github</a></p>
+            <p>Now: building <a href="https://www.chainpayai.app/" target="_blank" rel="noreferrer">ChainPay</a>, a
+              payment rail where AI agents can only spend within limits enforced on-chain on Solana, and co-founding
+              <a href="https://solana-ghana-community.onrender.com/" target="_blank" rel="noreferrer">Solana Ghana</a>, a
+              Ghana-first on-ramp for builders, where I mentor engineers.</p>
           </div>
         </div>
 
         <div class="block">
-          <h2>what i&rsquo;m working on</h2>
-          <p><strong>ChainPay</strong> &mdash; the universal payment rail for AI agents: one MCP endpoint for policy enforcement,
-            wallet authorization, routing, stablecoin settlement, and receipts. Solana is the first settlement layer. Give agents
-            limits, not your keys.</p>
-          <p><a href="projects.html">See all projects &rarr;</a></p>
-        </div>
-
-        <div class="block">
-          <h2>current career life</h2>
-          <p>My current focus is tokenisation and what has to be true off-chain for a token to mean anything on-chain: real-world
-            assets, tokenised securities, stablecoins as a settlement asset, and what a token holder actually owns. I write from
-            primary sources and separate confirmed fact from proposal, marketing claim, and my own opinion.</p>
-          <p><a href="ccl.html">Read what I am working on and tracking &rarr;</a></p>
-        </div>
-
-        <div class="block">
-          <h2>how i work</h2>
-          <p>I like owning the full path from a sharp product question to the systems that make it real: protocol rules, APIs,
-            developer tooling, deployment, and the feedback loop after release. I optimize for clear boundaries, measurable
-            behaviour, and software that stays understandable as it grows.</p>
-        </div>
-
-        <div class="block recent-posts">
-          <h2>writings</h2>
-          <ul class="post-list">
-      <li class="post-list-item">
-        <a href="article-solana-ghana-community.html">
-          <div class="post-list-item__meta">
-            <div>
-              <h4 class="post-list-item-meta__title">From Solana Summer School to Solana Ghana</h4> &middot;
-              <span class="publish-date post-meta">August 31, 2026</span>
-            </div>
-            <p class="post-list-item-meta__summary">building the Ghana-first route from curiosity to real Solana infrastructure &mdash; validators, tokenised assets, agentic payments and mobile products</p>
-          </div>
-        </a>
-      </li>
-      <li class="post-list-item">
-        <a href="universal-mcp.html">
-          <div class="post-list-item__meta">
-            <div>
-              <h4 class="post-list-item-meta__title">Building a Universal MCP for Agent Payments</h4> &middot;
-              <span class="publish-date post-meta">August 31, 2026</span>
-            </div>
-            <p class="post-list-item-meta__summary">how to give autonomous agents bounded financial authority while keeping control</p>
-          </div>
-        </a>
-      </li>
-      <li class="post-list-item">
-        <a href="article-protocol-engineer-chapter.html">
-          <div class="post-list-item__meta">
-            <div>
-              <h4 class="post-list-item-meta__title">The Protocol Engineer Chapter</h4> &middot;
-              <span class="publish-date post-meta">August 31, 2026</span>
-            </div>
-            <p class="post-list-item-meta__summary">how a backend developer learned to stop trusting systems and start building protocol rules</p>
-          </div>
-        </a>
-      </li>
-      <li class="post-list-item">
-        <a href="article-koyeb-heroku-buildpack.html">
-          <div class="post-list-item__meta">
-            <div>
-              <h4 class="post-list-item-meta__title">When Koyeb Ghosted Me: A TypeScript Compiler Meltdown</h4> &middot;
-              <span class="publish-date post-meta">January 28, 2025</span>
-            </div>
-            <p class="post-list-item-meta__summary">how I learned Koyeb uses Heroku buildpacks and both decided to hate my code simultaneously</p>
-          </div>
-        </a>
-      </li>
-      <li class="post-list-item">
-        <a href="article-geospatial-optimization.html">
-          <div class="post-list-item__meta">
-            <div>
-              <h4 class="post-list-item-meta__title">Optimizing Geospatial Property Search</h4> &middot;
-              <span class="publish-date post-meta">January 22, 2025</span>
-            </div>
-            <p class="post-list-item-meta__summary">from 10,000 queries to sub-second performance with bounding box filtering</p>
-          </div>
-        </a>
-      </li>
-      <li class="post-list-item">
-        <a href="article-split-payments.html">
-          <div class="post-list-item__meta">
-            <div>
-              <h4 class="post-list-item-meta__title">Building Split Payments for FlexDown</h4> &middot;
-              <span class="publish-date post-meta">January 15, 2025</span>
-            </div>
-            <p class="post-list-item-meta__summary">cutting payment processing costs 60% by replacing Paystack splits with our own engine</p>
-          </div>
-        </a>
-      </li>
+          <h2>Career</h2>
+          <p class="block-sub">Working experience.</p>
+          <ul class="xp">
+            <li class="xp-item">
+              <img class="xp-logo" src="logos/chainpay.png" alt="" width="48" height="48" />
+              <div class="xp-body">
+                <div class="xp-head">
+                  <h3 class="xp-role">Protocol Engineer</h3>
+                  <span class="xp-years">now</span>
+                </div>
+                <a class="xp-org" href="https://www.chainpayai.app/" target="_blank" rel="noreferrer">chainpayai.app</a>
+                <p class="xp-desc">I build ChainPay, a payment rail for AI agents. One MCP endpoint handles policy, wallet
+                  authorization, routing and stablecoin settlement on Solana, so agents get spending limits instead of keys.</p>
+              </div>
+            </li>
+            <li class="xp-item">
+              <img class="xp-logo" src="logos/enyata.svg" alt="" width="48" height="48" />
+              <div class="xp-body">
+                <div class="xp-head">
+                  <h3 class="xp-role">Backend Engineer</h3>
+                  <span class="xp-years">2024&ndash;2025</span>
+                </div>
+                <a class="xp-org" href="https://enyata.com/" target="_blank" rel="noreferrer">enyata.com</a>
+                <p class="xp-desc">I worked as a backend engineer at a custom enterprise software firm, building server-side
+                  systems for its client platforms.</p>
+              </div>
+            </li>
+            <li class="xp-item">
+              <img class="xp-logo xp-logo--dark" src="logos/mpc.png" alt="" width="48" height="48" />
+              <div class="xp-body">
+                <div class="xp-head">
+                  <h3 class="xp-role">Lead Engineer</h3>
+                  <span class="xp-years">2023&ndash;2024</span>
+                </div>
+                <a class="xp-org" href="https://www.mpcircle.org/" target="_blank" rel="noreferrer">mpcircle.org</a>
+                <p class="xp-desc">I joined Mensa Philosophical Circle as a backend engineer and moved up to lead engineer,
+                  owning work across both frontend and backend.</p>
+              </div>
+            </li>
           </ul>
-          <p><a href="writings.html">All writings &rarr;</a></p>
+        </div>
+
+        <div class="block">
+          <h2>Tinkering</h2>
+          <p><a>Somethings i have built </a></p>
+          <ul class="tinker">
+            <li class="tinker-item">
+              <img class="tinker-thumb" src="logos/flexdown.png" alt="" width="56" height="56" />
+              <div>
+                <a class="tinker-title" href="https://cyzegg.readdy.co/" target="_blank" rel="noreferrer">FlexDown</a>
+                <p>A real-estate platform for Ghana. Its <a href="article-split-payments.html">split-payments engine</a> cut
+                  processing costs by over 60% versus Paystack splits.</p>              </div>
+            </li>
+          </ul>
         </div>
       </div>
     </div>

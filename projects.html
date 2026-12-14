@@ -21,8 +21,9 @@
 
   <link rel="preconnect" href="https://fonts.googleapis.com" />
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
-  <link href="https://fonts.googleapis.com/css2?family=Lexend:wght@300;400;500;600;700&display=swap" rel="stylesheet" />
+  <link href="https://fonts.googleapis.com/css2?family=JetBrains+Mono:wght@500;700&family=Lexend:wght@300;400;500;600;700&display=swap" rel="stylesheet" />
   <link rel="stylesheet" href="styles.css" />
+  <script>try{var t=localStorage.getItem('theme');if(t==='dark'||t==='light')document.documentElement.setAttribute('data-theme',t)}catch(e){}</script>
 </head>
 
 <body>
@@ -66,18 +67,17 @@
     <div class="main">
       <div class="projects">
       <h1>projects</h1>
-      <p class="post-meta">selected things I have built and am still building</p>
+      <p class="post-meta">selected work</p>
 
       <article>
         <h2><a href="https://www.chainpayai.app/" target="_blank" rel="noreferrer">ChainPay</a></h2>
         <div class="post-meta">Devnet MVP &bull; Payments / protocol infrastructure</div>
-        <p class="project-description">The universal payment rail for AI agents. One MCP endpoint for policy enforcement, wallet authorization, routing, stablecoin settlement, and receipts. Solana is the first settlement layer. Give agents limits, not your keys.</p>
+        <p class="project-description">A payment rail for AI agents. One MCP endpoint handles policy, wallet authorization, routing, settlement and receipts. Agents get limits, not your keys.</p>
         <div class="spoilers-title">current build</div>
         <ul class="spoilers-list">
-          <li>One MCP endpoint for policy enforcement, wallet authorization, payment routing, stablecoin settlement, and receipt reads</li>
-          <li>Agent limits enforced through policy controls, mandates, and explicit wallet-authorization boundaries</li>
-          <li>Devnet settlement on Solana, currently supporting classic SPL USDC and Token-2022 PYUSD transparent paths</li>
-          <li>A standard x402 v2 human-signing route for direct token transfers, separate from ChainPay-native settlement</li>
+          <li>Agent limits enforced through policy controls, mandates and wallet-authorization boundaries</li>
+          <li>Devnet settlement on Solana in SPL USDC and Token-2022 PYUSD</li>
+          <li>An x402 v2 route for direct, human-signed token transfers</li>
         </ul>
         <div class="tech-stack">
           <span class="tech-tag">Rust</span>
