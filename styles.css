@@ -412,6 +412,100 @@ li { margin-top: .4em; margin-bottom: .4em; }
   line-height: 1.6;
 }
 
+.block ul.xp-work {
+  margin: 10px 0 0;
+  padding: 0 0 0 18px;
+  list-style: disc;
+  font-size: .9rem;
+  line-height: 1.6;
+}
+
+.block ul.xp-work li { margin: 0 0 6px; padding: 0; border: 0; }
+.block ul.xp-work li::marker { color: var(--muted); }
+
+/* link preview: a screenshot of the linked site on hover */
+
+.peek {
+  position: relative;
+  color: var(--ink);
+  font-weight: 500;
+  text-decoration: underline;
+  text-decoration-color: var(--rule);
+  text-underline-offset: 3px;
+}
+
+.peek:hover,
+.peek:focus-visible { text-decoration-color: var(--accent); }
+
+/* token colours: turquoise for USDC, EURC, PYUSD; lemon green for USDG */
+.peek--blue { --peek: #0a7fa0; }
+.peek--lime { --peek: #4f7d00; }
+
+@media (prefers-color-scheme: dark) {
+  :root:not([data-theme="light"]) .peek--blue { --peek: #3cc8e6; }
+  :root:not([data-theme="light"]) .peek--lime { --peek: #d4f36b; }
+}
+
+:root[data-theme="dark"] .peek--blue { --peek: #3cc8e6; }
+:root[data-theme="dark"] .peek--lime { --peek: #d4f36b; }
+
+.peek--blue,
+.peek--lime {
+  color: var(--peek);
+  text-decoration-color: color-mix(in srgb, var(--peek) 35%, transparent);
+}
+
+.peek--blue:hover,
+.peek--blue:focus-visible,
+.peek--lime:hover,
+.peek--lime:focus-visible { text-decoration-color: var(--peek); }
+
+.peek-card {
+  position: absolute;
+  bottom: calc(100% + 10px);
+  left: 50%;
+  z-index: 20;
+  width: 260px;
+  display: none;
+  flex-direction: column;
+  overflow: hidden;
+  background: var(--bg);
+  border: 1px solid var(--rule);
+  border-radius: 8px;
+  box-shadow: 0 12px 32px rgba(0, 0, 0, .14);
+  opacity: 0;
+  transform: translate(-50%, 4px);
+  transition: opacity .15s ease, transform .15s ease;
+  pointer-events: none;
+}
+
+.peek-card img {
+  display: block;
+  width: 100%;
+  height: auto;
+  aspect-ratio: 16 / 10;
+  object-fit: cover;
+}
+
+.peek-url {
+  padding: 7px 10px;
+  border-top: 1px solid var(--rule);
+  font-family: var(--font-display);
+  font-size: .7rem;
+  font-weight: 500;
+  color: var(--muted);
+}
+
+@media (hover: hover) and (min-width: 820px) {
+  .peek-card { display: flex; }
+  .peek:hover .peek-card,
+  .peek:focus-visible .peek-card { opacity: 1; transform: translate(-50%, 0); }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .peek-card { transition: none; }
+}
+
 /* tinkering (thumbnail, title, one line, tags) */
 
 .tinker-item {

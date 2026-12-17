@@ -101,8 +101,22 @@
                   <span class="xp-years">now</span>
                 </div>
                 <a class="xp-org" href="https://www.chainpayai.app/" target="_blank" rel="noreferrer">chainpayai.app</a>
-                <p class="xp-desc">I build ChainPay, a payment rail for AI agents. One MCP endpoint handles policy, wallet
-                  authorization, routing and stablecoin settlement on Solana, so agents get spending limits instead of keys.</p>
+                <ul class="xp-work">
+                  <li>Architected ChainPay's permissioned settlement protocol in Rust/Anchor, enforcing eight owner-defined
+                    controls on-chain so delegated agents can move stablecoins without ever holding the owner's keys.</li>
+                  <li>Designed a registry-driven asset layer that settles
+                    <a class="peek peek--blue" href="https://www.circle.com/usdc" target="_blank" rel="noreferrer">USDC<span class="peek-card" aria-hidden="true"><img src="previews/usdc.jpg" alt="" width="640" height="400" loading="lazy" /><span class="peek-url">circle.com/usdc</span></span></a>,
+                    <a class="peek peek--blue" href="https://www.paxos.com/assets/pyusd" target="_blank" rel="noreferrer">PYUSD<span class="peek-card" aria-hidden="true"><img src="previews/pyusd.jpg" alt="" width="640" height="400" loading="lazy" /><span class="peek-url">paxos.com/pyusd</span></span></a>,
+                    <a class="peek peek--blue" href="https://www.circle.com/eurc" target="_blank" rel="noreferrer">EURC<span class="peek-card" aria-hidden="true"><img src="previews/eurc.jpg" alt="" width="640" height="400" loading="lazy" /><span class="peek-url">circle.com/eurc</span></span></a>
+                    and
+                    <a class="peek peek--lime" href="https://globaldollar.com" target="_blank" rel="noreferrer">USDG<span class="peek-card" aria-hidden="true"><img src="previews/usdg.jpg" alt="" width="640" height="400" loading="lazy" /><span class="peek-url">globaldollar.com</span></span></a>
+                    across SPL Token and Token-2022 through one execution path, letting new assets launch without a program
+                    upgrade.</li>
+                  <li>Built a fail-closed Token-2022 compatibility engine that recognizes 18 mint extensions and blocks
+                    transfers involving active hooks, non-zero fees, frozen accounts or paused mints before signing.</li>
+                  <li>Engineered deterministic on-chain receipts that make every settlement auditable and reject a second
+                    payment of the same invoice under a mandate.</li>
+                </ul>
               </div>
             </li>
             <li class="xp-item">
@@ -115,6 +129,10 @@
                 <a class="xp-org" href="https://enyata.com/" target="_blank" rel="noreferrer">enyata.com</a>
                 <p class="xp-desc">I worked as a backend engineer at a custom enterprise software firm, building server-side
                   systems for its client platforms.</p>
+                <ul class="xp-work">
+                  <li>Built reusable internal security packages for encryption and dependency scanning.</li>
+                  <li>Analyzed build-tool vulnerabilities across two products and developed internal developer tooling.</li>
+                </ul>
               </div>
             </li>
             <li class="xp-item">
@@ -127,6 +145,16 @@
                 <a class="xp-org" href="https://www.mpcircle.org/" target="_blank" rel="noreferrer">mpcircle.org</a>
                 <p class="xp-desc">I joined Mensa Philosophical Circle as a backend engineer and moved up to lead engineer,
                   owning work across both frontend and backend.</p>
+                <ul class="xp-work">
+                  <li>Promoted from backend engineer to technical lead, owning architecture, database design and code
+                    review while mentoring three engineers across frontend and backend.</li>
+                  <li>Took full ownership of a ride-sharing platform, rewriting it in TypeScript and using Uber's H3
+                    hexagonal grid for geospatial rider&ndash;driver matching.</li>
+                  <li>Re-architected a learning management system as a modular monolith and led its migration from
+                    JavaScript to TypeScript, reducing runtime errors by 25%.</li>
+                  <li>Built a MongoDB observability pipeline that exposed N+1 queries and connection pool exhaustion
+                    behind request timeouts during traffic spikes.</li>
+                </ul>
               </div>
             </li>
           </ul>
