@@ -63,3 +63,26 @@
 
   sync();
 })();
+
+// career bullets: show the first few, the rest behind "See more"
+(function () {
+  var lists = document.querySelectorAll('ul.xp-work[data-show]');
+  Array.prototype.forEach.call(lists, function (ul) {
+    var n = parseInt(ul.getAttribute('data-show'), 10) || 0;
+    if (ul.children.length <= n) return;
+
+    var btn = document.createElement('button');
+    btn.type = 'button';
+    btn.className = 'xp-more';
+    btn.setAttribute('aria-expanded', 'false');
+    if (ul.id) btn.setAttribute('aria-controls', ul.id);
+    btn.textContent = 'See more';
+    ul.parentNode.insertBefore(btn, ul.nextSibling);
+
+    btn.addEventListener('click', function () {
+      var open = ul.classList.toggle('is-open');
+      btn.setAttribute('aria-expanded', String(open));
+      btn.textContent = open ? 'See less' : 'See more';
+    });
+  });
+})();

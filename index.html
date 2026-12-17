@@ -23,7 +23,7 @@
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
   <link href="https://fonts.googleapis.com/css2?family=JetBrains+Mono:wght@500;700&family=Lexend:wght@300;400;500;600;700&display=swap" rel="stylesheet" />
   <link rel="stylesheet" href="styles.css" />
-  <script>try{var t=localStorage.getItem('theme');if(t==='dark'||t==='light')document.documentElement.setAttribute('data-theme',t)}catch(e){}</script>
+  <script>document.documentElement.classList.add('js');try{var t=localStorage.getItem('theme');if(t==='dark'||t==='light')document.documentElement.setAttribute('data-theme',t)}catch(e){}</script>
 </head>
 
 <body>
@@ -101,7 +101,7 @@
                   <span class="xp-years">now</span>
                 </div>
                 <a class="xp-org" href="https://www.chainpayai.app/" target="_blank" rel="noreferrer">chainpayai.app</a>
-                <ul class="xp-work">
+                <ul class="xp-work" id="xp-chainpay" data-show="2">
                   <li>Architected ChainPay's permissioned settlement protocol in Rust/Anchor, enforcing eight owner-defined
                     controls on-chain so delegated agents can move stablecoins without ever holding the owner's keys.</li>
                   <li>Designed a registry-driven asset layer that settles
@@ -129,7 +129,7 @@
                 <a class="xp-org" href="https://enyata.com/" target="_blank" rel="noreferrer">enyata.com</a>
                 <p class="xp-desc">I worked as a backend engineer at a custom enterprise software firm, building server-side
                   systems for its client platforms.</p>
-                <ul class="xp-work">
+                <ul class="xp-work" id="xp-enyata" data-show="1">
                   <li>Built reusable internal security packages for encryption and dependency scanning.</li>
                   <li>Analyzed build-tool vulnerabilities across two products and developed internal developer tooling.</li>
                 </ul>
@@ -145,7 +145,7 @@
                 <a class="xp-org" href="https://www.mpcircle.org/" target="_blank" rel="noreferrer">mpcircle.org</a>
                 <p class="xp-desc">I joined Mensa Philosophical Circle as a backend engineer and moved up to lead engineer,
                   owning work across both frontend and backend.</p>
-                <ul class="xp-work">
+                <ul class="xp-work" id="xp-mpc" data-show="2">
                   <li>Promoted from backend engineer to technical lead, owning architecture, database design and code
                     review while mentoring three engineers across frontend and backend.</li>
                   <li>Took full ownership of a ride-sharing platform, rewriting it in TypeScript and using Uber's H3
