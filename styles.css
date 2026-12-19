@@ -362,6 +362,7 @@ li { margin-top: .4em; margin-bottom: .4em; }
   height: 48px;
   border-radius: 10px;
   border: 1px solid var(--rule);
+  margin: 0;
   padding: 9px;
   background: var(--logo-bg);
   object-fit: contain;
@@ -444,6 +445,27 @@ li { margin-top: .4em; margin-bottom: .4em; }
 .xp-more:hover { text-decoration: underline; text-underline-offset: 3px; }
 .xp-more:focus-visible { outline: 2px solid var(--accent); outline-offset: 2px; border-radius: 2px; }
 
+/* career.html opens straight into a block, so pull it up under the title */
+article.post > h1 + .block { margin-top: 36px; }
+
+/* home: link from the short career list to career.html */
+.view-all {
+  display: inline-block;
+  margin-top: 20px;
+  padding: 6px 0;
+  font-family: var(--font-display);
+  font-size: .8rem;
+  font-weight: 500;
+  color: var(--ink);
+  text-decoration: underline;
+  text-decoration-color: var(--rule);
+  text-underline-offset: 4px;
+}
+
+.view-all::after { content: " \2192"; }
+.view-all:hover,
+.view-all:focus-visible { color: var(--accent); text-decoration-color: var(--accent); }
+
 /* link preview: a screenshot of the linked site on hover */
 
 .peek {
@@ -502,6 +524,7 @@ li { margin-top: .4em; margin-bottom: .4em; }
 
 .peek-card img {
   display: block;
+  margin: 0;
   width: 100%;
   height: auto;
   aspect-ratio: 16 / 10;
@@ -545,6 +568,7 @@ li { margin-top: .4em; margin-bottom: .4em; }
   flex: 0 0 56px;
   width: 56px;
   height: 56px;
+  margin: 0;
   border-radius: 10px;
   border: 1px solid var(--rule);
   object-fit: cover;
